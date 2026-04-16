@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="22-sonli Umumta'lim Maktabi – Bilim, Tarbiya va Kelajak. Zamonaviy ta'lim muhiti, malakali o'qituvchilar va yuqori sifatli ta'lim." />
+  <meta name="keywords" content="22-maktab, umumta'lim maktabi, Uzbekistan, maktab, ta'lim, bilim" />
+  <meta name="author" content="22-sonli Umumta'lim Maktabi" />
+  <meta property="og:title" content="22-sonli Umumta'lim Maktabi" />
+  <meta property="og:description" content="Bilim, Tarbiya va Kelajak – 22-maktab rasmiy veb-sayti" />
+  <meta property="og:type" content="website" />
+  <title>22-sonli Umumta'lim Maktabi | Rasmiy Sayt</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <img src="assets/logo.png" alt="22-Maktab Logo" class="logo-img" />
+        <div class="logo-text">
+          <span class="logo-title">22-Maktab</span>
+          <span class="logo-sub">Umumta'lim Maktabi</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Bosh sahifa</a></li>
+        <li><a href="#about" class="nav-link">Biz haqimizda</a></li>
+        <li><a href="#stats" class="nav-link">Ko'rsatkichlar</a></li>
+        <li><a href="#teachers" class="nav-link">O'qituvchilar</a></li>
+        <li><a href="#news" class="nav-link">Yangiliklar</a></li>
+        <li><a href="#gallery" class="nav-link">Galereya</a></li>
+        <li><a href="#contact" class="nav-link">Aloqa</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menyuni ochish">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span>Toshkent viloyati, O'zbekiston</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="title-line">Bilim va</span>
+        <span class="title-line gradient-text">Kelajak</span>
+        <span class="title-line">Makoni</span>
+      </h1>
+      <p class="hero-desc">
+        22-sonli umumta'lim maktabi – har bir o'quvchiga sifatli ta'lim, zamonaviy 
+        bilim va yorqin kelajak imkoniyatlarini taqdim etuvchi muassasa.
+      </p>
+      <div class="hero-actions">
+        <a href="#about" class="btn btn-primary">
+          <span>Batafsil o'qish</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <span>Bog'lanish</span>
+        </a>
+      </div>
+      <div class="hero-quick-stats">
+        <div class="quick-stat">
+          <span class="qstat-num">1200+</span>
+          <span class="qstat-label">O'quvchi</span>
+        </div>
+        <div class="qstat-divider"></div>
+        <div class="quick-stat">
+          <span class="qstat-num">85+</span>
+          <span class="qstat-label">O'qituvchi</span>
+        </div>
+        <div class="qstat-divider"></div>
+        <div class="quick-stat">
+          <span class="qstat-num">35+</span>
+          <span class="qstat-label">Yillik tajriba</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <div class="hero-img-glow"></div>
+      <img src="assets/building.png" alt="22-Maktab binosi" class="hero-img" />
+      <div class="floating-card card-1">
+        <span class="fc-icon">🏆</span>
+        <div>
+          <strong>98%</strong>
+          <span>Imtihon o'tish</span>
+        </div>
+      </div>
+      <div class="floating-card card-2">
+        <span class="fc-icon">📚</span>
+        <div>
+          <strong>15+</strong>
+          <span>Fan to'garaklari</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-down">
+      <a href="#about">
+        <div class="scroll-icon"><span></span></div>
+        <span>Pastga aylantiring</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== ANNOUNCEMENT TICKER ===== -->
+  <div class="ticker-wrap">
+    <div class="ticker-label">📢 YANGILIKLAR</div>
+    <div class="ticker-track">
+      <div class="ticker-content">
+        <span>📅 2026-yil olimpiadasi ro'yxatga olish boshlandi</span>
+        <span>🏅 Matematika olimpiadasi g'oliblarimizni tabriklаymiz!</span>
+        <span>📖 Yangi o'quv yili uchun kitoblar tayyor</span>
+        <span>🎓 Bitiruv marosimi – 2026-yil 20-may</span>
+        <span>🌟 Maktabimiz "Yilning eng yaxshi maktabi" unvonini oldi</span>
+        <span>⚽ Sport musobaqasi – 25-aprel, soat 10:00</span>
+      </div>
+      <div class="ticker-content" aria-hidden="true">
+        <span>📅 2026-yil olimpiadasi ro'yxatga olish boshlandi</span>
+        <span>🏅 Matematika olimpiadasi g'oliblarimizni tabriklаymiz!</span>
+        <span>📖 Yangi o'quv yili uchun kitoblar tayyor</span>
+        <span>🎓 Bitiruv marosimi – 2026-yil 20-may</span>
+        <span>🌟 Maktabimiz "Yilning eng yaxshi maktabi" unvonini oldi</span>
+        <span>⚽ Sport musobaqasi – 25-aprel, soat 10:00</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images">
+          <div class="about-img-main">
+            <img src="assets/students.png" alt="22-maktab o'quvchilari" />
+          </div>
+          <div class="about-img-accent">
+            <img src="assets/teachers.png" alt="O'qituvchilar jamoasi" />
+          </div>
+          <div class="about-year-badge">
+            <strong>1990</strong>
+            <span>yildan beri</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <div class="section-badge">Biz haqimizda</div>
+          <h2 class="section-title">Bilim va <span class="gradient-text">Tarbiyaning</span> Uyasi</h2>
+          <p class="about-text">
+            22-sonli umumta'lim maktabi 1990-yilda tashkil etilgan bo'lib, bugungi kunda 
+            viloyatimizning eng nufuzli ta'lim muassasalaridan biriga aylangan. Maktabimiz 
+            zamonaviy ta'lim texnologiyalari va an'anaviy qadriyatlarni uyg'unlashtirgan holda 
+            ta'lim beradi.
+          </p>
+          <p class="about-text">
+            Bizning maqsadimiz – har bir o'quvchini to'liq salohiyatini ro'yobga chiqarishga 
+            yordam berish, ularda mustaqil fikrlash, ijodkorlik va hayotiy ko'nikmalarni 
+            shakllantirish.
+          </p>
+          <div class="about-features">
+            <div class="feat-item">
+              <div class="feat-icon">🎯</div>
+              <div>
+                <strong>Maqsadga yo'naltirilgan</strong>
+                <span>Har bir o'quvchiga individual yondashuv</span>
+              </div>
+            </div>
+            <div class="feat-item">
+              <div class="feat-icon">💡</div>
+              <div>
+                <strong>Innovatsion ta'lim</strong>
+                <span>Zamonaviy texnologiyalar bilan o'qitish</span>
+              </div>
+            </div>
+            <div class="feat-item">
+              <div class="feat-icon">🌍</div>
+              <div>
+                <strong>Global standartlar</strong>
+                <span>Xalqaro ta'lim dasturlari asosida</span>
+              </div>
+            </div>
+            <div class="feat-item">
+              <div class="feat-icon">🏅</div>
+              <div>
+                <strong>Yutuqlar</strong>
+                <span>Ko'plab olimpiada g'oliblari</span>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary mt-4">Hujjat topshirish</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section class="stats-section" id="stats">
+    <div class="stats-bg"></div>
+    <div class="container">
+      <div class="section-header center">
+        <div class="section-badge">Ko'rsatkichlar</div>
+        <h2 class="section-title">Maktabimiz <span class="gradient-text">Raqamlarda</span></h2>
+        <p class="section-sub">So'nggi o'quv yili natijalari va maktab statistikasi</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card" data-count="1200">
+          <div class="stat-icon">👨‍🎓</div>
+          <div class="stat-number" id="stat1">0</div>
+          <div class="stat-plus">+</div>
+          <div class="stat-label">Jami O'quvchilar</div>
+          <div class="stat-bar"><div class="stat-fill" style="width:85%"></div></div>
+        </div>
+        <div class="stat-card" data-count="85">
+          <div class="stat-icon">👩‍🏫</div>
+          <div class="stat-number" id="stat2">0</div>
+          <div class="stat-plus">+</div>
+          <div class="stat-label">Malakali O'qituvchilar</div>
+          <div class="stat-bar"><div class="stat-fill" style="width:78%"></div></div>
+        </div>
+        <div class="stat-card" data-count="98">
+          <div class="stat-icon">🏆</div>
+          <div class="stat-number" id="stat3">0</div>
+          <div class="stat-plus">%</div>
+          <div class="stat-label">Imtihon O'tish Darajasi</div>
+          <div class="stat-bar"><div class="stat-fill" style="width:98%"></div></div>
+        </div>
+        <div class="stat-card" data-count="150">
+          <div class="stat-icon">🥇</div>
+          <div class="stat-number" id="stat4">0</div>
+          <div class="stat-plus">+</div>
+          <div class="stat-label">Olimpiada G'oliblari</div>
+          <div class="stat-bar"><div class="stat-fill" style="width:70%"></div></div>
+        </div>
+        <div class="stat-card" data-count="35">
+          <div class="stat-icon">📅</div>
+          <div class="stat-number" id="stat5">0</div>
+          <div class="stat-plus">+</div>
+          <div class="stat-label">Yillik Faoliyat</div>
+          <div class="stat-bar"><div class="stat-fill" style="width:92%"></div></div>
+        </div>
+        <div class="stat-card" data-count="15">
+          <div class="stat-icon">🔬</div>
+          <div class="stat-number" id="stat6">0</div>
+          <div class="stat-plus">+</div>
+          <div class="stat-label">Fan To'garaklari</div>
+          <div class="stat-bar"><div class="stat-fill" style="width:60%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TEACHERS ===== -->
+  <section class="teachers section" id="teachers">
+    <div class="container">
+      <div class="section-header center">
+        <div class="section-badge">Pedagoglar jamoasi</div>
+        <h2 class="section-title">Bizning <span class="gradient-text">O'qituvchilarimiz</span></h2>
+        <p class="section-sub">Malakali va tajribali pedagoglar jamoasi bilan tanishing</p>
+      </div>
+      <div class="teachers-grid">
+        <div class="teacher-card">
+          <div class="teacher-img-wrap">
+            <img src="assets/teachers.png" alt="Direktor" class="teacher-img" />
+            <div class="teacher-badge">Direktor</div>
+          </div>
+          <div class="teacher-info">
+            <h3>Karimov Alisher Baxtiyorovich</h3>
+            <p>Biologiya fani o'qituvchisi, pedagogika fanlari nomzodi</p>
+            <div class="teacher-exp">
+              <span>🎓 Tajriba: 20 yil</span>
+            </div>
+          </div>
+        </div>
+        <div class="teacher-card">
+          <div class="teacher-img-wrap">
+            <img src="assets/teachers.png" alt="Matematika o'qituvchisi" class="teacher-img" />
+            <div class="teacher-badge">Matematika</div>
+          </div>
+          <div class="teacher-info">
+            <h3>Nazarova Maftuna Ilyosovna</h3>
+            <p>Matematika va informatika o'qituvchisi, oliy toifa</p>
+            <div class="teacher-exp">
+              <span>🎓 Tajriba: 15 yil</span>
+            </div>
+          </div>
+        </div>
+        <div class="teacher-card">
+          <div class="teacher-img-wrap">
+            <img src="assets/teachers.png" alt="Ingliz tili o'qituvchisi" class="teacher-img" />
+            <div class="teacher-badge">Ingliz tili</div>
+          </div>
+          <div class="teacher-info">
+            <h3>Usmonova Dilnoza Xoliqovna</h3>
+            <p>Ingliz tili va adabiyoti o'qituvchisi, IELTS 7.5</p>
+            <div class="teacher-exp">
+              <span>🎓 Tajriba: 12 yil</span>
+            </div>
+          </div>
+        </div>
+        <div class="teacher-card">
+          <div class="teacher-img-wrap">
+            <img src="assets/teachers.png" alt="Kimyo o'qituvchisi" class="teacher-img" />
+            <div class="teacher-badge">Kimyo</div>
+          </div>
+          <div class="teacher-info">
+            <h3>Toshmatov Sardor Nematjonovich</h3>
+            <p>Kimyo va biologiya o'qituvchisi, olimpiada g'oliblarini tayyorlovchi</p>
+            <div class="teacher-exp">
+              <span>🎓 Tajriba: 10 yil</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NEWS ===== -->
+  <section class="news section" id="news">
+    <div class="container">
+      <div class="section-header center">
+        <div class="section-badge">So'nggi yangiliklar</div>
+        <h2 class="section-title">Maktab <span class="gradient-text">Yangiliklari</span></h2>
+        <p class="section-sub">Maktab hayotidan so'nggi xabarlar va e'lonlar</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card featured-news">
+          <div class="news-img-wrap">
+            <img src="assets/students.png" alt="Olimpiada g'oliblari" class="news-img" />
+            <div class="news-category">🏆 Yutuq</div>
+          </div>
+          <div class="news-content">
+            <div class="news-date">📅 15-aprel, 2026</div>
+            <h3 class="news-title">Matematika olimpiadasi g'oliblari!</h3>
+            <p class="news-excerpt">
+              Maktabimiz o'quvchilari viloyat matematika olimpiadasida 1-va 2-o'rinlarni 
+              qo'lga kiritdi. G'oliblarimiz: Akbar Yusupov (9-sinf) va Zulfiya Rahimova (10-sinf).
+            </p>
+            <a href="#" class="news-link">Batafsil o'qish →</a>
+          </div>
+        </article>
+        <article class="news-card">
+          <div class="news-img-wrap">
+            <img src="assets/building.png" alt="Yangi laboratoriya" class="news-img" />
+            <div class="news-category">🔬 Ta'lim</div>
+          </div>
+          <div class="news-content">
+            <div class="news-date">📅 10-aprel, 2026</div>
+            <h3 class="news-title">Yangi kimyo laboratoriyasi ochildi</h3>
+            <p class="news-excerpt">
+              Zamonaviy jihozlar bilan ta'minlangan yangi kimyo laboratoriyamiz rasmiy 
+              ravishda foydalanishga topshirildi.
+            </p>
+            <a href="#" class="news-link">Batafsil →</a>
+          </div>
+        </article>
+        <article class="news-card">
+          <div class="news-img-wrap">
+            <img src="assets/teachers.png" alt="Sport musobaqasi" class="news-img" />
+            <div class="news-category">⚽ Sport</div>
+          </div>
+          <div class="news-content">
+            <div class="news-date">📅 5-aprel, 2026</div>
+            <h3 class="news-title">Futbol musobaqasida g'alaba</h3>
+            <p class="news-excerpt">
+              Maktabimiz futbol jamoasi viloyat o'rtasidagi musobaqada birinchi o'rinni 
+              egalladi. Jamoamizni tabriklаymiz!
+            </p>
+            <a href="#" class="news-link">Batafsil →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section-header center">
+        <div class="section-badge">Foto galereya</div>
+        <h2 class="section-title">Maktab <span class="gradient-text">Hayotidan</span></h2>
+        <p class="section-sub">Eng yorqin lahzalar va maktab tadbiri xotiralari</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item gi-large">
+          <img src="assets/building.png" alt="22-maktab binosi" />
+          <div class="gallery-overlay">
+            <span>Maktab binosi</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/students.png" alt="Dars jarayoni" />
+          <div class="gallery-overlay"><span>Dars jarayoni</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/teachers.png" alt="O'qituvchilar" />
+          <div class="gallery-overlay"><span>Pedagoglar jamoasi</span></div>
+        </div>
+        <div class="gallery-item gi-wide">
+          <img src="assets/students.png" alt="Olimpiada tayyorgarlik" />
+          <div class="gallery-overlay"><span>Olimpiada tayyorgarligi</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/building.png" alt="Sport zali" />
+          <div class="gallery-overlay"><span>Sport zali</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SCHEDULE ===== -->
+  <section class="schedule-section section" id="schedule">
+    <div class="container">
+      <div class="section-header center">
+        <div class="section-badge">Ish tartibi</div>
+        <h2 class="section-title">Maktab <span class="gradient-text">Jadvali</span></h2>
+      </div>
+      <div class="schedule-wrap">
+        <div class="schedule-card">
+          <div class="sch-icon">🌅</div>
+          <h3>1-smena</h3>
+          <p class="sch-time">08:00 – 13:00</p>
+          <p class="sch-desc">1–5 sinflar</p>
+        </div>
+        <div class="schedule-card">
+          <div class="sch-icon">☀️</div>
+          <h3>2-smena</h3>
+          <p class="sch-time">13:30 – 18:30</p>
+          <p class="sch-desc">6–11 sinflar</p>
+        </div>
+        <div class="schedule-card">
+          <div class="sch-icon">📞</div>
+          <h3>Qabul vaqti</h3>
+          <p class="sch-time">Dushanba–Shanba</p>
+          <p class="sch-desc">09:00 – 17:00</p>
+        </div>
+        <div class="schedule-card">
+          <div class="sch-icon">🎉</div>
+          <h3>Dam olish</h3>
+          <p class="sch-time">Yakshanba</p>
+          <p class="sch-desc">Bayram kunlari</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header center">
+        <div class="section-badge">Bog'lanish</div>
+        <h2 class="section-title">Biz Bilan <span class="gradient-text">Bog'laning</span></h2>
+        <p class="section-sub">Savollar, takliflar va murojaat uchun</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="ci-icon">📍</div>
+            <div>
+              <strong>Manzil</strong>
+              <span>Toshkent viloyati, Yangiyo'l tumani, Mustaqillik ko'chasi, 22</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">📞</div>
+            <div>
+              <strong>Telefon</strong>
+              <span>+998 70 123 45 67</span>
+              <span>+998 70 765 43 21</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">📧</div>
+            <div>
+              <strong>Elektron pochta</strong>
+              <span>maktab22@edu.uz</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">🕐</div>
+            <div>
+              <strong>Ish vaqti</strong>
+              <span>Du–Sha: 08:00 – 18:00</span>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-link" id="telegramLink" aria-label="Telegram">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248l-2.008 9.456c-.149.666-.54.829-1.094.516l-3.027-2.23-1.46 1.404c-.162.162-.298.298-.61.298l.218-3.08 5.623-5.079c.245-.217-.053-.337-.38-.12L6.77 14.186l-2.99-.934c-.65-.203-.664-.65.136-.962l11.67-4.5c.541-.196 1.014.132.976.458z"/></svg>
+            </a>
+            <a href="#" class="social-link" id="instagramLink" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="#" class="social-link" id="youtubeLink" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <h3>Xabar yuborish</h3>
+          <div class="form-group">
+            <label for="fullName">To'liq ism</label>
+            <input type="text" id="fullName" placeholder="Ismingizni kiriting" required />
+          </div>
+          <div class="form-group">
+            <label for="phoneNum">Telefon raqam</label>
+            <input type="tel" id="phoneNum" placeholder="+998 XX XXX XX XX" required />
+          </div>
+          <div class="form-group">
+            <label for="msgSubject">Mavzu</label>
+            <select id="msgSubject">
+              <option value="">Mavzuni tanlang</option>
+              <option value="admission">Qabul</option>
+              <option value="teachers">O'qituvchilar</option>
+              <option value="schedule">Jadval</option>
+              <option value="other">Boshqa</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="msgText">Xabar</label>
+            <textarea id="msgText" rows="4" placeholder="Xabaringizni yozing..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary w-full" id="sendBtn">
+            <span>Yuborish</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/logo.png" alt="22-Maktab" class="footer-logo" />
+          <p>22-sonli umumta'lim maktabi – bilim, tarbiya va kelajak makoni. Har bir o'quvchi uchun yorqin kelajak!</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Telegram">📱</a>
+            <a href="#" aria-label="Instagram">📸</a>
+            <a href="#" aria-label="YouTube">🎬</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Sahifalar</h4>
+          <ul>
+            <li><a href="#home">Bosh sahifa</a></li>
+            <li><a href="#about">Biz haqimizda</a></li>
+            <li><a href="#teachers">O'qituvchilar</a></li>
+            <li><a href="#news">Yangiliklar</a></li>
+            <li><a href="#contact">Aloqa</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Ta'lim</h4>
+          <ul>
+            <li><a href="#">Dars jadvali</a></li>
+            <li><a href="#">To'garaklar</a></li>
+            <li><a href="#">Olimpiadalar</a></li>
+            <li><a href="#">Kutubxona</a></li>
+            <li><a href="#">E-jurnal</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Aloqa</h4>
+          <p>📍 Toshkent viloyati, Yangiyo'l tumani</p>
+          <p>📞 +998 70 123 45 67</p>
+          <p>📧 maktab22@edu.uz</p>
+          <p>🕐 Du–Sha: 08:00–18:00</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 22-sonli Umumta'lim Maktabi. Barcha huquqlar himoyalangan.</p>
+        <p>Toshkent viloyati Xalq ta'limi boshqarmasi tizimida</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== CHATBOT ===== -->
+  <div class="chatbot-wrapper" id="chatbotWrapper">
+    <!-- Toggle button -->
+    <button class="chatbot-toggle" id="chatbotToggle" aria-label="Chat botni ochish">
+      <div class="toggle-icon open-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+        </svg>
+        <div class="chat-notification-dot"></div>
+      </div>
+      <div class="toggle-icon close-icon hidden">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </div>
+    </button>
+
+    <!-- Chat window -->
+    <div class="chatbot-window" id="chatbotWindow">
+      <div class="chat-header">
+        <div class="chat-avatar">
+          <img src="assets/logo.png" alt="Bot" />
+          <div class="avatar-online"></div>
+        </div>
+        <div class="chat-header-info">
+          <h4>22-Maktab Yordamchi 🤖</h4>
+          <span class="online-status">● Online</span>
+        </div>
+        <button class="chat-minimize" id="chatMinimize" aria-label="Yopish">✕</button>
+      </div>
+
+      <div class="chat-messages" id="chatMessages">
+        <div class="chat-welcome">
+          <div class="welcome-icon">🎓</div>
+          <h3>Salom! Men 22-Maktab AI yordamchisiman</h3>
+          <p>Maktab haqidagi savollaringizga javob berishga tayyorman. Nima so'rashni xohlaysiz?</p>
+          <div class="quick-questions">
+            <button class="quick-q" onclick="sendQuickQ('Qabul tartibi haqida ma\'lumot bering')">📋 Qabul tartibi</button>
+            <button class="quick-q" onclick="sendQuickQ('Dars jadvali qanday?')">📅 Dars jadvali</button>
+            <button class="quick-q" onclick="sendQuickQ('O\'qituvchilar haqida ma\'lumot bering')">👩‍🏫 O'qituvchilar</button>
+            <button class="quick-q" onclick="sendQuickQ('Maktabingizning afzalliklari nima?')">⭐ Afzalliklar</button>
+            <button class="quick-q" onclick="sendQuickQ('Maktab manzili va telefon raqami?')">📍 Aloqa</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="chat-typing hidden" id="chatTyping">
+        <div class="typing-dots">
+          <span></span><span></span><span></span>
+        </div>
+        <span>Yordamchi javob yozmoqda...</span>
+      </div>
+
+      <div class="chat-input-wrap">
+        <input 
+          type="text" 
+          id="chatInput" 
+          class="chat-input" 
+          placeholder="Savolingizni yozing..." 
+          autocomplete="off"
+          aria-label="Chat xabar"
+        />
+        <button class="chat-send-btn" id="chatSendBtn" aria-label="Yuborish">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== SCROLL TO TOP ===== -->
+  <button class="scroll-top" id="scrollTop" aria-label="Yuqoriga">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

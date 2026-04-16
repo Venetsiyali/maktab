@@ -1,0 +1,11 @@
+# Git ignore fayllar
+node_modules/
+.env
+.env.local
+.DS_Store
+Thumbs.db
+*.log
+.vercel
+
+# API Key - bu faylni hech qachon GitHub'ga yuklamang!
+config.js
