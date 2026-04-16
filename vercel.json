@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "name": "22-maktab",
+  "name": "maktab_22",
   "builds": [
     {
       "src": "index.html",
